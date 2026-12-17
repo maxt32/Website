@@ -1,27 +1,61 @@
-@charset "utf-8";
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>index.html</title>
+<link href="style.css" rel="stylesheet" type="text/css">
+<style>
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: black;
+}
 
-body {
-	background-color: wheat;
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: Brown;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #333;
 }
 
 img.circle-photo {
-	width: 300px;
-	height: 300px;
-	border-radius: 50%;
-	object-fit: cover;
-	display: block;
-	margin: 0 auto;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
 }
+</style>
+</head>
 
-img.circle-photo:hover {
-	border: dotted 5px green;
-	border-radius: 50%;
-}
+<body>
+	<ul>
+	  <li><a href="index.html">Home</a></li>
+	  <li><a href="project.html">News</a></li>
+	  <li><a href="#contact">Contact</a></li>
+	  <li><a href="#about">About</a></li>
+	</ul>
 
-h1 {
-	text-decoration: underline solid 5px black;
-	color: saddlebrown;
-	letter-spacing: -1px;
-	word-spacing: 3px;
-	text-shadow: 2px 2px 4px black;
-}
+	<center>
+
+	<h1>Max Thomas's Website</h1>
+
+	
+
+	<img class="circle-photo" src="https://images.discovery-prod.axs.com/2026/02/concrete-boys_02-25-26_20_699f5439c5190.png">
+
+	</center>
+</body>
+</html>
